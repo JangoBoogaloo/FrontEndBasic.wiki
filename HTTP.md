@@ -6,6 +6,8 @@
 
 HTTP methods such as GET, HEAD, PUT, DELETE, OPTIONS, and TRACE are considered idempotent. They can be retried or executed multiple times without causing unintended side effects.
 
+* POST is not idempotent, it might create duplicate resource
+
 
 
 ## Response
