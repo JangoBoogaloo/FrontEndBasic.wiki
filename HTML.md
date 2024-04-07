@@ -13,7 +13,14 @@
 
 # Tags
 
-### HyperLink
+### Hyperlink
 ```html
 <a href="filelocation.html">The Link</a>
+```
+
+### Image
+
+```html
+<img src="myimage.jpeg" width="360" height="480"></img> 
+```
 ```
