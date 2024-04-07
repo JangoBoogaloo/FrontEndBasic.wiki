@@ -39,4 +39,14 @@
 </table>
 ```
 
-### Form
+## Form
+
+```html
+<form action="/registration" method="POST">
+  <label for="username">Username:</label><br>
+  <input type="text" name="username"/>
+  <label for="password">Password:</label><br>
+  <input type="password"/>
+  <input type="submit"/>
+</form>
+```
