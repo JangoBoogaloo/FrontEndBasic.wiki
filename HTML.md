@@ -51,4 +51,5 @@
 </form>
 ```
 
-## DOM
+## DOM - Document Object Model
+Tree structure of model of the objects in your HTML file
