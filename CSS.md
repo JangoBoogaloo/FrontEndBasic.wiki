@@ -1,4 +1,9 @@
 # Cascade Style Sheets
+
+### Rule
+* selector
+* Declaration block
+
 ```css
 h1 {
   color: blue;
