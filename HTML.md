@@ -23,4 +23,20 @@
 ```html
 <img src="myimage.jpeg" width="360" height="480"></img> 
 ```
+
+### Table
+
+```html
+<table>
+  <tr>
+    <th>Title 1</th>
+    <th>Title 2</th>
+  </tr>
+  <tr>
+    <td>data1</td>
+    <td>data2</td>
+  </tr>
+</table>
 ```
+
+### Form
