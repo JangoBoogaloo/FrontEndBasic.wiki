@@ -10,3 +10,10 @@
   </body>
 </html>
 ```
+
+# Tags
+
+### HyperLink
+```html
+<a href="filelocation.html">The Link</a>
+```
