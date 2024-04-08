@@ -14,3 +14,24 @@ h1 {
 ## Box model
 
 ## Document Flow - Block vs Inline
+
+### Block
+
+```html
+<div>
+<form>
+<h1>
+<h2>
+```
+
+### Inline
+```html
+<a>
+<img>
+<input>
+<label>
+<b>
+<i>
+<em>
+<span>
+```
