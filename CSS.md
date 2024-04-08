@@ -1,6 +1,6 @@
 # Cascade Style Sheets
 
-### Rule
+## Rule
 * selector
 * Declaration block
 
@@ -10,3 +10,7 @@ h1 {
   background-color: grey;
 }
 ```
+
+## Box model
+
+## Document Flow - Block vs Inline
